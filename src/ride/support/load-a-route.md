@@ -1,11 +1,16 @@
 ---
 title: Load a route
-description: Import a GPX route from the Files app, Mail, Safari, or AirDrop, then find it, filter it, and ride it.
+description: Import a GPX route from the Files app, Mail, Safari, or AirDrop, or ride your Strava routes, then find, filter, and ride them.
 category: Getting started
 order: 30
 ---
 
-Acme Ride rides routes that you plan in another app or website and export as a **GPX** file. Komoot, Ride with GPS, Strava, and most route planners can export GPX. Acme Ride can't create routes itself, and it doesn't read FIT or TCX files.
+Acme Ride rides routes that you plan in another app or website. There are two ways to get them:
+
+- **Import a GPX file.** Komoot, Ride with GPS, Strava, and most route planners can export GPX.
+- **Connect Strava** and ride the routes you've made there, with no file needed. See [Strava routes](#strava-routes) below.
+
+Acme Ride can't create routes itself, and it doesn't read FIT or TCX files.
 
 ## Import a route
 
@@ -38,7 +43,28 @@ Routes are imported one file at a time. The route takes its name from the GPX fi
 | That file couldn't be read. | Try saving the file to Files first, then import it from the Routes tab. |
 | Still Importing | Another route is still importing. Try again in a moment. |
 
+<h2 id="strava-routes">Strava routes</h2>
+
+Once you [connect Strava](/ride/support/connect-strava/), the **Routes** tab has two tabs at the top: **Local** for the routes you've imported, and **Strava** for your cycling routes on Strava.
+
+- Your Strava routes are listed newest first, and more load as you scroll. Pull down to refresh.
+- Strava routes aren't added to your library. Acme Ride shows the list from Strava and downloads a route when you open it.
+- A route you open stays on your iPhone for 7 days, so you can open and ride it without a connection. After that, open it again while you're online. To keep a route for good, export it from Strava as a GPX file and import it.
+- Tap the **Filter** button to filter by distance and elevation gain.
+- If you didn't allow "View data about your private routes, segments, and events" when you connected, only your public routes appear. Reconnect in **Settings → Strava** to allow it.
+
+A Strava route's details include a **View on Strava** link. Acme Ride doesn't send Strava data to other services, so Strava routes have no weather section, wind forecast, road surfaces, or written description. On the **New Ride** sheet, the weather is for where you are, not the start of the route.
+
+| Message | What it means |
+|---|---|
+| No Routes on Strava | You have no cycling routes on Strava yet. Routes you make on Strava appear here. |
+| Couldn't reach Strava | You're offline, or Strava can't be reached. Routes you opened in the last seven days still appear. Tap **Try Again**. |
+| Route Not on Strava | The route was deleted on Strava, or it's private. |
+| This copy of the route is more than seven days old. | Open the route again when you're online. |
+
 ## Find a route
+
+With Strava connected, the routes you've imported are on the **Local** tab.
 
 Each route in the **Routes** tab shows a map thumbnail, its name, a short summary, and its distance.
 
@@ -69,9 +95,9 @@ Any of these starts a ride on a route:
 
 - On the route's detail screen, tap **Use Route**.
 - In the Routes list, swipe right on a route and tap **Use Route**.
-- Tap **Start Ride**, then tap **Route** on the **New Ride** sheet and pick a route.
+- Tap **Start Ride**, then tap **Route** on the **New Ride** sheet and pick a route. With Strava connected, switch between **Local** and **Strava** at the top. A Strava route you haven't opened in the last 7 days downloads first. To ride without a route, tap **None** at the top right.
 
-With a route chosen, the **Turn-by-Turn** switch appears. Leave it on to get an alert and a tone before each turn, or turn it off to just show the route on the map. See [Turn-by-turn directions](/ride/support/turn-by-turn-directions/).
+With a route chosen, the **Turn-by-Turn** switch appears. Turn-by-turn works on Strava routes too, with turns worked out from the route's shape. Leave it on to get an alert and a tone before each turn, or turn it off to just show the route on the map. See [Turn-by-turn directions](/ride/support/turn-by-turn-directions/).
 
 ## Delete a route
 

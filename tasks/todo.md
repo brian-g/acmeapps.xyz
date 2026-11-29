@@ -278,3 +278,36 @@ its uncommitted pairing-scan change is deliberately not documented).
     and the tables at 390.
 - Not verified: the Files app folder name ("On My iPhone → Acme Ride → Rides")
   needs a device check.
+
+## Acme Ride: document Strava integration (2026-11-29) — complete
+
+Source of truth: CyclometerAI `main` @ 7c43c0b. Start-sheet Strava picker (#636, S05.2) is
+uncommitted in the app repo; documented anyway (decided at check-in: assume it ships with Strava).
+
+- [x] `src/ride/index.njk`: add a "Strava" feature item (routes, choose-to-upload, segment PRs)
+- [x] `support/load-a-route.md`: intro + description mention Strava; new "Ride a Strava route"
+      section (Local | Strava, live list, 7-day cache, View on Strava, no weather/wind); link to Strava article(s)
+- [x] Strava support section (structure per check-in): connect + permissions, uploads (Sync To,
+      statuses, duplicates, Synced To, Sync swipe), routes, segments, disconnect / revoke / new iPhone, what's shared
+- [x] `support/ride-history-and-export.md`: link "upload to Strava" line to the new article
+- [x] `src/ride/privacy.md`: Strava framed as the rider's choice; what's sent/read/stored; token service; bump `updated`
+- [x] Verify: build, no unrendered tags, internal links resolve, screenshots light/dark (phone)
+
+Flag to app repo (not this task): disconnect alert says "Cyclometer" (AccountsFeature.swift:173-187).
+
+### Review
+
+Check-in decisions: new "Strava" support section (4 articles), Strava routes live in Load a route,
+document the #636 picker, keep the marketing "no backend" wording.
+
+New: `connect-strava`, `upload-rides-to-strava`, `strava-segments`, `disconnect-strava` (category Strava,
+between Riding and Your data). Edited: ride `index.njk` (Strava item), `load-a-route`, `record-a-ride`
+(Sync To step), `ride-history-and-export`, support index description, `privacy.md` (Strava paragraphs,
+Apple Health now conditional on Sync To, updated 2026-11-29).
+
+Verified: build clean; all 8 pages emitted; no unrendered tags; every internal `/ride/` link resolves;
+`#strava-routes` anchor present; Strava section lists 4 articles; sitemap has them; smoke.sh OK; phone
+screenshots of support index, Load a route (dark), upload status table, ride page read correctly.
+
+Facts trace to CyclometerAI main @ 7c43c0b plus the #636 working tree. Not stated because unverified:
+Strava activity visibility default, whether starred routes appear. Revisit if #636 changes its strings.

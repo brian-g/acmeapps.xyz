@@ -5,11 +5,11 @@ category: Your data
 order: 130
 ---
 
-Every ride you finish is saved in the **Rides** tab. Rides are stored only on your iPhone.
+Every ride you finish is saved in the **Rides** tab. Rides are stored only on your iPhone, unless you choose to send them somewhere.
 
 ## Review a ride
 
-Tap a ride in the **Rides** tab to see its map, stats, elevation, heart rate, and the sensors it used.
+Tap a ride in the **Rides** tab to see its map, stats, elevation, heart rate, and the sensors it used. For a ride you've sent to Strava, **Synced To** links to the activity and **Strava Segments** lists your segments. See [Strava segments](/ride/support/strava-segments/).
 
 Tap the map to open it full screen. **Map Options** lets you:
 
@@ -23,7 +23,7 @@ Open the ride and tap **Edit** to change its **Title** or add **Notes**, then ta
 
 ## Export a ride as GPX
 
-Acme Ride writes a GPX file for every ride you finish, so you can upload it to Strava, Garmin Connect, Ride with GPS, or any app that reads GPX.
+Acme Ride writes a GPX file for every ride you finish, so you can upload it to Strava, Garmin Connect, Ride with GPS, or any app that reads GPX. To send rides to Strava without a file, connect Strava instead. See [Upload rides to Strava](/ride/support/upload-rides-to-strava/).
 
 **Share one ride**
 
@@ -40,6 +40,6 @@ Each GPX file includes your track with speed, heart rate, and cadence at every p
 - In the **Rides** tab, swipe left on a ride and tap **Delete**. It's deleted right away.
 - From the summary after you finish, tap **Delete Ride** and confirm.
 
-Deleting a ride also deletes its workout from Apple Health. The ride's GPX file stays in the Files app until you delete it there.
+Deleting a ride also deletes its workout from Apple Health. The ride's GPX file stays in the Files app until you delete it there. A ride you've sent to Strava stays on Strava until you delete it there.
 
 There's no way to delete all rides at once. Deleting the Acme Ride app removes all its rides and routes from your iPhone. Workouts already saved to Apple Health stay there.
