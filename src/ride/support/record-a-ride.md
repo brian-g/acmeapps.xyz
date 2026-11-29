@@ -41,7 +41,8 @@ If Auto-pause is off and you stay stopped for 5 minutes, Acme Ride pauses the ri
 1. Tap **Pause**, then **Finish**.
 2. Confirm with **Finish**.
 3. The ride summary opens. It shows a map, your stats (distance, time, average speed, average cadence, and vehicles that passed you), an elevation profile, and time in heart rate zones.
-4. Change the ride's **Name** if you like, then tap **Finish Ride**.
+4. Change the ride's **Name** if you like. Under **Sync To**, choose where to send the ride: **Apple Health**, and **Strava** if you've connected it.
+5. Tap **Finish Ride**.
 
 To throw the ride away instead, tap **Delete Ride** at the top left.
 
@@ -51,9 +52,10 @@ When you finish, Acme Ride:
 
 - saves the ride to your ride history,
 - writes a GPX file of it to the Files app,
-- saves it to Apple Health as a cycling workout, if you've allowed it.
+- saves it to Apple Health as a cycling workout, if you've allowed it and **Apple Health** is on under **Sync To**,
+- uploads it to Strava, if **Strava** is on under **Sync To**.
 
-See [Ride history and GPX export](/ride/support/ride-history-and-export/) and [How Acme Ride uses Apple Health data](/ride/support/apple-health/).
+See [Ride history and GPX export](/ride/support/ride-history-and-export/), [How Acme Ride uses Apple Health data](/ride/support/apple-health/), and [Upload rides to Strava](/ride/support/upload-rides-to-strava/).
 
 ## If your ride is interrupted
 
