@@ -52,7 +52,7 @@ For `wrangler pages dev`, put them in `.dev.vars` (gitignored).
 
 Strava's API settings: **Authorization Callback Domain** exactly `acmeapps.xyz`. Strava doesn't trim it, so a stray
 space rejects every redirect with `redirect_uri invalid`. Strava matches on the redirect's host, so the app's
-`cyclometer://acmeapps.xyz/strava` and any `https://acmeapps.xyz/…` page pass (subdomains too). `localhost` is
+`xyz.acmeapps.ride://acmeapps.xyz/strava` and any `https://acmeapps.xyz/…` page pass (subdomains too). `localhost` is
 always allowed.
 
 **Rate limiting.** One WAF rule (Security → WAF → Rate limiting rules): when *URI Path* starts with
