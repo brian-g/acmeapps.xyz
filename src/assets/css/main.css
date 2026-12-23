@@ -614,6 +614,56 @@ img {
   object-position: 50% 60%;
 }
 
+/*
+ * App screenshot: a phone rising out of the hero's bottom edge, under the
+ * text on narrow screens and right beside it on wide ones. Either way it
+ * keeps left of the photo's subject, who rides at about 70% across.
+ * The hero clips the phone's lower part; --bleed is the share cut off.
+ */
+.hero:has(.hero__shot) {
+  --shot-w: min(46vw, 13rem);
+  --bleed: 0.3;
+}
+
+.hero__inner:has(.hero__shot) {
+  display: grid;
+  align-items: end;
+  gap: var(--gap);
+  /* The phone makes the hero taller than its min-height; keep the icon
+     clear of the header that overlaps the hero's top. */
+  padding-block: calc(var(--header-h) + var(--gap)) 0;
+}
+
+.hero__shot {
+  justify-self: start;
+  width: var(--shot-w);
+  /* 1635 / 800: the image's aspect ratio. */
+  margin-block-end: calc(var(--shot-w) * -2.044 * var(--bleed));
+  filter: drop-shadow(0 1.5rem 2.5rem rgb(0 0 0 / 0.45));
+}
+
+/* Credit stays bottom-right, beside the phone rather than over it. */
+.hero:has(.hero__shot) .hero__credit {
+  max-width: calc(100% - var(--shot-w) - 3 * var(--gap));
+}
+
+@media (min-width: 48rem) {
+  /* Text and phone widths scale with the viewport so the pair ends
+     short of the rider at any width. */
+  .hero:has(.hero__shot) {
+    --shot-w: min(18vw, 18rem);
+    --bleed: 0.4;
+  }
+
+  .hero__inner:has(.hero__shot) {
+    grid-template-columns: min(36rem, 44vw) auto;
+  }
+
+  .hero__inner:has(.hero__shot) .hero__text {
+    padding-block-end: clamp(3rem, 2rem + 4vw, 5.5rem);
+  }
+}
+
 .hero .app-intro__subtitle {
   color: #fff;
 }

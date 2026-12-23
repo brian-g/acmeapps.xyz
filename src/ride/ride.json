@@ -14,6 +14,12 @@
       "alt": "A cyclist rides a road bike around a bend in a forest road",
       "credit": "Viktor Bystrov",
       "url": "https://unsplash.com/photos/Gi0OMNguFaw"
+    },
+    "screenshot": {
+      "src": "/assets/img/ride-dashboard",
+      "width": 800,
+      "height": 1635,
+      "alt": "The Acme Ride dashboard on an iPhone, showing speed, distance, time, cadence, heart rate and zones, pace, wind, and a map"
     }
   }
 }

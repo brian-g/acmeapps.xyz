@@ -25,6 +25,16 @@ layout: base.njk
 
   <div class="hero__inner">
     <div class="hero__text app-intro">{{ intro | safe }}</div>
+    {%- if app.screenshot %}
+    <img
+      class="hero__shot"
+      src="{{ app.screenshot.src }}-400.webp"
+      srcset="{{ app.screenshot.src }}-400.webp 400w, {{ app.screenshot.src }}-800.webp 800w"
+      sizes="(min-width: 48rem) min(18vw, 18rem), min(46vw, 13rem)"
+      width="{{ app.screenshot.width }}"
+      height="{{ app.screenshot.height }}"
+      alt="{{ app.screenshot.alt }}">
+    {%- endif %}
   </div>
 
   <p class="hero__credit">
