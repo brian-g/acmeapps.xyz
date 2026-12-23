@@ -3,14 +3,35 @@ layout: app.njk
 title: Acme Ride
 description: "Acme Ride is a cycling dashboard for iPhone. Big, sun-readable numbers, radar alerts, and your sensors, with no account and rides that stay on your phone."
 ---
+{% from "showcase.njk" import showcase %}
+
+{% call showcase("On the bike", "Detailed metrics while you ride", "/assets/img/ride-metrics",
+  "The Acme Ride dashboard on an iPhone, showing a speed gauge, cadence and heart rate graphs, time in each heart rate zone, and active calories") %}
+  <p>Speed, cadence, heart rate and zones, grade, climbing, pace, and calories. Tap any widget for more, like your time in each heart rate zone.</p>
+  <p>Choose from over 20 widgets in small, wide, and large sizes, from a speed gauge and a full map to the next climb on your route and the time left until sunset. Arrange them across as many pages as you need.</p>
+{% endcall %}
+
+{% call showcase("After the ride", "Detailed after-ride metrics", "/assets/img/ride-after-ride",
+  "A finished ride in Acme Ride, with its route on a map and a summary of ascent, descent, average speed, heart rate, cadence, and calories") %}
+  <p>Review distance, time, speed, climbing, heart rate, cadence, and calories for every ride.</p>
+  <p>Color the map by speed, grade, cadence, or heart rate. Ride with a radar, and see each place a vehicle passed you.</p>
+{% endcall %}
+
+{% call showcase("Day or night", "Dark mode", "/assets/img/ride-dark-mode",
+  "A route in Acme Ride in dark mode, drawn on a dark map above its distance, climbing, and maximum grade") %}
+  <p>Acme Ride follows your iPhone&rsquo;s Light and Dark appearance, so early-morning and evening rides are easy on your eyes.</p>
+{% endcall %}
+
+{% call showcase("Before you roll out", "Weather before the ride and during", "/assets/img/ride-weather",
+  "The New Ride screen in Acme Ride, with the chosen route, an hourly rain forecast, and the sensors it is searching for") %}
+  <p>See current conditions and the hourly forecast where you are, or at the start of your route, as you set up a ride.</p>
+  <p>On the dashboard, the Weather widget shows the wind relative to the direction you&rsquo;re riding. On a route, Acme Ride warns you about rain ahead.</p>
+{% endcall %}
+
 <section class="app-section">
-  <p class="eyebrow">Built for the ride</p>
+  <p class="eyebrow">And more</p>
   <h2>Everything you need at a glance. Nothing you don&rsquo;t.</h2>
   <ul class="features">
-    <li>
-      <h3>Readable in full sun</h3>
-      <p>Big, high-contrast numbers you can read with one glance, even with the screen dimmed.</p>
-    </li>
     <li>
       <h3>Radar alerts</h3>
       <p>Pair a Garmin Varia and see vehicles approaching from behind before you hear them.</p>
@@ -20,24 +41,24 @@ description: "Acme Ride is a cycling dashboard for iPhone. Big, sun-readable num
       <p>Connects to Bluetooth heart rate, speed, and cadence sensors. HR zones are set from your Apple Health data.</p>
     </li>
     <li>
-      <h3>Personalizable Dashboard</h3>
-      <p>Easily customize your dashboard to show the metrics that matter most to you.</p>
-    </li>
-    <li>
       <h3>Routes and Directions</h3>
       <p>Import routes as GPX files from your favorite planner, and get turn-by-turn directions as you ride.</p>
     </li>
     <li>
       <h3>Strava, on your terms</h3>
       <p>Connect Strava to ride your Strava routes, send the rides you choose to Strava, and see your segment PRs. Nothing goes to Strava unless you send it.</p>
-    </li>
-    <li>
-      <h3>Integrated Weather</h3>
-      <p>Real-time weather updates and forecasts right in the app, so you can plan your rides accordingly.</p>
+      <picture>
+        <source srcset="/assets/img/powered-by-strava-white.svg" media="(prefers-color-scheme: dark)">
+        <img class="features__logo" src="/assets/img/powered-by-strava-orange.svg" width="365" height="37" alt="Powered by Strava">
+      </picture>
     </li>
     <li>
       <h3>Native iPhone</h3>
       <p>Optimized for the iPhone, with a seamless integration to Apple services such as Apple Health, making every interaction feel natural and intuitive.</p>
+    </li>
+    <li>
+      <h3>Readable in full sun</h3>
+      <p>Big, high-contrast numbers you can read with one glance, even with the screen dimmed.</p>
     </li>
   </ul>
 </section>

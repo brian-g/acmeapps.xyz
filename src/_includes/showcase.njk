@@ -1,0 +1,31 @@
+{#-
+  A feature shown with a phone screenshot: text on one side, phone on the
+  other. Sides alternate on wide screens (see .showcase in main.css).
+
+  shot: image path without the size suffix; expects {shot}-400.webp and
+        {shot}-800.webp, exported at 800x1635 like the hero phone.
+  Body copy goes in the call block:
+
+    {% call showcase("Eyebrow", "Title", "/assets/img/ride-x", "Alt text") %}
+      <p>...</p>
+    {% endcall %}
+-#}
+{% macro showcase(eyebrow, title, shot, alt) %}
+<section class="app-section showcase">
+  <div class="showcase__text">
+    <p class="eyebrow">{{ eyebrow }}</p>
+    <h2>{{ title }}</h2>
+    {{ caller() }}
+  </div>
+  <img
+    class="showcase__shot"
+    src="{{ shot }}-400.webp"
+    srcset="{{ shot }}-400.webp 400w, {{ shot }}-800.webp 800w"
+    sizes="(min-width: 48rem) min(24vw, 18rem), min(62vw, 16rem)"
+    width="800"
+    height="1635"
+    alt="{{ alt }}"
+    loading="lazy"
+    decoding="async">
+</section>
+{% endmacro %}

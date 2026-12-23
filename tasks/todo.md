@@ -311,3 +311,29 @@ screenshots of support index, Load a route (dark), upload status table, ride pag
 
 Facts trace to CyclometerAI main @ 7c43c0b plus the #636 working tree. Not stated because unverified:
 Strava activity visibility default, whether starred routes appear. Revisit if #636 changes its strings.
+
+## Ride page: feature list additions (2026-12-23) — complete
+
+- [x] Move "Readable in full sun" to the end of the feature list
+- [x] Add "Detailed metrics while you ride", "Over 20 dashboard widgets" (22 in the app's widget registry), "Detailed after-ride metrics", "Dark mode"
+- [x] Official "Powered by Strava" mark (Strava API logo pack 1.2): orange in light, white in dark via `<picture>`
+- [x] Verify: smoke.sh OK; light/dark desktop and dark mobile screenshots checked
+
+### Review
+
+Copy is drawn from the support docs and the app's widget/ride-detail code, so every claim matches shipped behaviour.
+12 items lay out as 3 full rows of 4 on desktop. Logo files are unmodified, only scaled with CSS.
+
+## Ride page: screenshot feature sections (2026-12-23) — complete
+
+- [x] Export "Mockup 2–5 en" from CyclometerDesign `assets/app-store/screenshots.sketch` (sketchtool), encode 400w/800w WebP (`cwebp -q 80`)
+- [x] `src/_includes/showcase.njk` macro (call block for body copy), lazy-loaded phone with srcset
+- [x] Ride page: 4 showcases (metrics, after-ride, dark mode, weather), then "And more" grid of 6, then Private by design
+- [x] CSS `.showcase`: stacked on mobile, side by side ≥48rem, phone alternates via `:nth-child(even of .showcase)`
+- [x] Verify: build OK, smoke.sh OK, 4 showcases in output, all new imgs have alt + width/height, desktop light/dark + mobile screenshots checked
+
+### Review
+
+New images total ~500 KB at 800w (21–94 KB each), in line with the hero phone, and lazy-loaded.
+Radar and turn-by-turn stay in the grid until there are screenshots for them; a new section is one
+`{% call showcase(...) %}` plus one export. Known nit: the "And more" grid is 4 + 2 at desktop width.
